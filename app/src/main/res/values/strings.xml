@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">PC Záloha</string>
+    <string name="nav_dashboard">Přehled</string>
+    <string name="nav_sources">Soubory</string>
+    <string name="nav_schedule">Plán a PC</string>
+    <string name="nav_guide">Návod</string>
+
+    <string name="notification_channel_name">Průběh zálohování</string>
+    <string name="notification_channel_desc">Stav automatické i ruční zálohy souborů na PC s Windows 11</string>
+    <string name="notification_backup_running">Probíhá záloha na PC…</string>
+    <string name="notification_backup_done">Záloha dokončena</string>
+    <string name="notification_backup_failed">Záloha se nezdařila</string>
+    <string name="notification_status_channel_name">Stálý stav na pozadí</string>
+    <string name="notification_status_channel_desc">Tichá stavová lišta zobrazující aktivní běh aplikace a příští čas zálohy</string>
+    <string name="notification_keepalive_title">PC Záloha • Aktivní</string>
+    <string name="notification_keepalive_loading">Načítám stav zálohování…</string>
+    <string name="notification_action_backup_now">Zálohovat nyní</string>
+
+    <string name="cd_hero_banner">Ilustrace zálohování souborů z telefonu přes Wi-Fi do stolního PC</string>
+    <string name="cd_guide_banner">Ilustrace více telefonů posílajících roztříděné složky do jednoho PC s Windows 11</string>
+    <string name="cd_back">Zpět</string>
+    <string name="cd_copy">Kopírovat</string>
+    <string name="cd_remove_folder">Odebrat složku</string>
+    <string name="cd_toggle_password">Zobrazit nebo skrýt heslo</string>
+    <string name="cd_scan_network">Vyhledat PC ve Wi-Fi síti</string>
+    <string name="cd_refresh">Obnovit</string>
+    <string name="cd_history">Historie záloh</string>
+</resources>

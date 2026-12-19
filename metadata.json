@@ -1,0 +1,6 @@
+{
+  "name": "PC Záloha",
+  "description": "Automatická záloha vybraných souborů a složek přes Wi-Fi na PC s Windows 11 s tříděním podle telefonu a návodem na nastavení.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
